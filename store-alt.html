@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Store — TRACKSNACK RECORDS</title>
+<meta name="description" content="Tracksnack Records store.">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="stylesheet" href="css/style-alt.css">
+</head>
+<body>
+<nav class="taskbar">
+
+  <button class="menu-toggle">☰ MENU</button>
+  <div class="nav-links">
+    <a href="index-alt.html">Home</a>
+    <a href="releases-alt.html">Releases</a>
+    <a href="artists-alt.html">Artists</a>
+    <a href="store-alt.html">Store</a>
+    <a href="about-alt.html">About</a>
+    <a href="contact-alt.html">Demos</a>
+  </div>
+  <span class="clock" id="clock">12:00 PM</span>
+</nav>
+
+<main class="wrap">
+  <h1 class="section-title">STORE</h1>
+  <p class="lead">A cleaner version of the store with a single pre-order release and a small merch set.</p>
+  <div class="pixel-rule"></div>
+
+  <section class="grid grid-3">
+    <div class="window card">
+      <div class="title-bar"><span>SNACK SAMPLER 001</span><span class="dots"><span>_</span><span>□</span><span>x</span></span></div>
+      <div class="window-body">
+        <div class="thumb" style="background:linear-gradient(135deg,#2d6cdf,#8a4fff);display:grid;place-items:center">
+          <span style="font-family:inherit;color:#fff;font-size:.9rem;text-align:center">SNACK<br>SAMPLER</span>
+        </div>
+        <span class="chip green">PRE-ORDER</span>
+        <h3>Snack Sampler 001</h3>
+        <p class="meta">12" Vinyl · $28</p>
+        <p>Limited first-run sampler pressed on heavyweight wax.</p>
+        <a class="btn btn-primary" href="#">PRE-ORDER</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="pixel-rule"></div>
+  <h2 class="section-title">MERCH</h2>
+  <section class="grid grid-3">
+    <div class="window card">
+      <div class="title-bar"><span>CLASSIC TEE</span><span class="dots"><span>_</span><span>□</span><span>x</span></span></div>
+      <div class="window-body">
+        <div class="thumb" style="background:#f4efe8;display:grid;place-items:center;padding:0;overflow:hidden">
+          <img src="assets/img/tee-photo.png" alt="Classic Tee photo" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <h3>Classic Tee</h3>
+        <p class="meta">$32</p>
+      </div>
+    </div>
+    <div class="window card">
+      <div class="title-bar"><span>TRUCKER</span><span class="dots"><span>_</span><span>□</span><span>x</span></span></div>
+      <div class="window-body">
+        <div class="thumb" style="background:#f4efe8;display:grid;place-items:center;padding:0;overflow:hidden">
+          <img src="assets/img/trucker-photo.png" alt="Trucker photo" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <h3>Trucker</h3>
+        <p class="meta">$26</p>
+      </div>
+    </div>
+    <div class="window card">
+      <div class="title-bar"><span>TRACK PANT</span><span class="dots"><span>_</span><span>□</span><span>x</span></span></div>
+      <div class="window-body">
+        <div class="thumb" style="background:#f4efe8;display:grid;place-items:center;padding:0;overflow:hidden">
+          <img src="assets/img/merch-track-pant-mockup.svg" alt="Track Pant mockup" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <h3>Track Pant</h3>
+        <p class="meta">$55</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <span>© <span id="yr"></span> TRACKSNACK RECORDS — all rights reserved.</span>
+    <span><a href="releases-alt.html">Releases</a> · <a href="artists-alt.html">Artists</a> · <a href="contact-alt.html">Demos</a> · <a href="about-alt.html">About</a></span>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script src="js/main.js"></script>
+</body>
+</html>

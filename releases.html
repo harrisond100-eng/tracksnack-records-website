@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Releases — TRACKSNACK RECORDS</title>
+<meta name="description" content="The Tracksnack Records discography — vinyl, cassette and digital releases.">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="taskbar">
+
+  <button class="menu-toggle">☰ MENU</button>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="releases.html">Releases</a>
+    <a href="artists.html">Artists</a>
+    <a href="store.html">Store</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Demos</a>
+  </div>
+  <span class="clock" id="clock">12:00 PM</span>
+</nav>
+
+<main class="wrap">
+  <h1 class="section-title">♪ DISCOGRAPHY.DIR</h1>
+  <p class="lead">Every cut we've pressed, newest first. Tap a release for the tracklist — vinyl & tape ship worldwide, digital is instant.</p>
+  <div class="pixel-rule"></div>
+
+  <section class="grid grid-3">
+
+    <!-- SNK-001 -->
+    <div class="window card">
+      <div class="title-bar"><span>TS001</span><span class="dots"><span>x</span></span></div>
+      <div class="window-body">
+        <div class="thumb" style="background:#111;display:grid;place-items:center;padding:0;overflow:hidden">
+          <img src="assets/img/snack-sampler-art.png" alt="Snack Sampler 001 artwork" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <span class="chip blue">DEBUT</span>
+        <h3>Snack Sampler 001</h3>
+        <p class="meta">12" Vinyl LP · 2026</p>
+        <p>The label's debut compilation. Six tracks, one boot sequence.</p>
+        <a class="btn btn-primary" href="store.html">BUY · $30</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="pixel-rule"></div>
+
+  <!-- TRACKLIST WINDOW -->
+  <section class="window">
+    <div class="title-bar"><span>SNK-001 — tracklist.txt</span><span class="dots"><span>_</span><span>□</span><span>x</span></span></div>
+    <div class="window-body" style="font-family:var(--mono);font-size:1.25rem;color:#111;line-height:1.6">
+      <p><b>V/A — "Loading…"</b> · 12" Vinyl LP</p>
+      <div class="pixel-rule" style="margin:12px 0"></div>
+      <p><strong>A1</strong> Lanky - Jah Bless</p>
+      <p><strong>A2</strong> Rhaff - Jupiter's Realm</p>
+      <p><strong>A3</strong> Hoopty - Milwaukee</p>
+      <p><strong>B1</strong> Crypt Keepers - Wednesday's Jam</p>
+      <p><strong>B2</strong> Julian Ortega - Glide Control</p>
+      <p><strong>B3</strong> Kelly Peanuts - Metro Mover</p>
+    </div>
+  </section>
+
+  <div class="notice">📼 Looking for digital? Every release is also available DRM-free in WAV + MP3 the moment it drops in the <a href="store.html" style="color:var(--nes-cyan)">Store</a>.</div>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <span>© <span id="yr"></span> TRACKSNACK RECORDS — all rights reserved.</span>
+    <span><a href="store.html">Store</a> · <a href="artists.html">Artists</a> · <a href="contact.html">Demos</a> · <a href="about.html">About</a></span>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script src="js/shopify-config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demos &amp; Contact — TRACKSNACK RECORDS</title>
+<meta name="description" content="Submit a demo to Tracksnack Records, or get in touch for booking and stockist enquiries.">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="taskbar">
+
+  <button class="menu-toggle">☰ MENU</button>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="releases.html">Releases</a>
+    <a href="artists.html">Artists</a>
+    <a href="store.html">Store</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Demos</a>
+  </div>
+  <span class="clock" id="clock">12:00 PM</span>
+</nav>
+
+<main class="wrap">
+  <h1 class="section-title">✉ DEMOS &amp; CONTACT</h1>
+  <p class="lead">Got a track that fits the crate? Send it over. We listen to everything — give us a couple of weeks to dig through the inbox.</p>
+  <div class="pixel-rule"></div>
+
+  <section class="grid grid-2">
+    <!-- DEMO FORM -->
+    <div class="window">
+      <div class="title-bar"><span>submit_demo.dlg</span><span class="dots"><span>_</span><span>□</span><span>x</span></span></div>
+      <div class="window-body">
+        <form id="demo-form" enctype="multipart/form-data" onsubmit="return false">
+          <div class="field"><label>Artist / band name</label><input type="text" name="artist" required></div>
+          <div class="field"><label>Email</label><input type="email" name="email" required></div>
+          <div class="field"><label>SoundCloud link</label><input type="url" name="link" placeholder="https://" required></div>
+          <div class="field">
+            <label>Upload a file (optional)</label>
+            <input type="file" id="demo-file" name="attachment" accept="audio/*,video/*,.zip,.mp3,.wav,.m4a,.mp4">
+            <p id="demo-file-name" style="margin-top:8px;font-family:var(--mono);font-size:1rem;color:#444">No file selected</p>
+          </div>
+          <div class="field"><label>Genre</label>
+            <select name="genre">
+              <option>Beats / Hip-Hop</option><option>Synth-Funk / Electronic</option>
+              <option>Dream-Pop / Indie</option><option>House / Dance</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label>Tell us about it</label><textarea name="msg" placeholder="A line or two about you and the tracks..."></textarea></div>
+          <button class="btn btn-primary" id="demo-submit">▶ SEND DEMO</button>
+          <p id="demo-ok" style="display:none;font-family:var(--mono);font-size:1.2rem;color:var(--nes-green);margin-top:12px">✓ Demo received — thanks! We'll be in touch.</p>
+        </form>
+      </div>
+    </div>
+
+    <!-- CONTACT INFO -->
+    <div>
+      <div class="window" style="margin-bottom:22px">
+        <div class="title-bar"><span>contact.nfo</span><span class="dots"><span>x</span></span></div>
+        <div class="window-body" style="font-family:var(--mono);font-size:1.25rem;color:#111">
+          <p>&gt; DEMOS &nbsp;... demos@tracksnackrecords.com</p>
+          <p>&gt; GENERAL .. label@tracksnackrecords.com</p>
+          <p>&gt; CUSTOMER SUPPORT  support@tracksnackrecords.com</p>
+          <div class="pixel-rule" style="margin:14px 0"></div>
+          <p>&gt; SOCIAL ..</p>
+          <p style="margin-left:18px">Instagram · <a href="https://www.instagram.com/tracksnackrecords/" target="_blank" rel="noopener noreferrer">@tracksnackrecords</a></p>
+          <p style="margin-left:18px">Bandcamp · tracksnack</p>
+          <p style="margin-left:18px">SoundCloud · <a href="https://soundcloud.com/tracksnackrecords" target="_blank" rel="noopener noreferrer">tracksnackrecords</a></p>
+        </div>
+      </div>
+      <div class="notice">
+        💾 <b>Demo tips:</b> 2–3 of your strongest tracks, a streaming link (no attachments), and a sentence on who you are. That's it — no need for a press kit.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <span>© <span id="yr"></span> TRACKSNACK RECORDS — all rights reserved.</span>
+    <span><a href="store.html">Store</a> · <a href="releases.html">Releases</a> · <a href="artists.html">Artists</a> · <a href="about.html">About</a></span>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script>
+  /* Demo form: front-end confirmation only. To collect real submissions,
+     point the form at Formspree / Getform / your own endpoint (see README). */
+  const fileInput=document.getElementById('demo-file');
+  const fileName=document.getElementById('demo-file-name');
+  fileInput?.addEventListener('change',function(){
+    const files=Array.from(this.files||[]);
+    fileName.textContent=files.length?`Selected: ${files.map(f=>f.name).join(', ')}`:'No file selected';
+  });
+
+  document.getElementById('demo-submit')?.addEventListener('click',function(){
+    const f=document.getElementById('demo-form');
+    if(!f.checkValidity()){f.reportValidity();return;}
+    const files=Array.from(fileInput?.files||[]);
+    const msg=document.getElementById('demo-ok');
+    msg.textContent=files.length?`✓ Demo received — thanks! We'll be in touch. Attachment ready: ${files[0].name}`:'✓ Demo received — thanks! We'll be in touch.';
+    msg.style.display='block';
+    f.reset();
+    fileName.textContent='No file selected';
+  });
+</script>
+<script src="js/shopify-config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

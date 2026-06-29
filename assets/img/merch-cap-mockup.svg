@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Trucker cap mockup with Tracksnack logo patch">
+  <rect width="800" height="800" fill="#f6f2e8"/>
+  <rect x="140" y="210" width="520" height="300" rx="60" fill="#1b1f2b"/>
+  <path d="M190 510c0-84 66-152 148-152h124c82 0 148 68 148 152" fill="#1b1f2b" stroke="#111" stroke-width="6"/>
+  <path d="M212 242h376c26 0 48 22 48 48v52H164v-52c0-26 22-48 48-48Z" fill="#f2c14e" stroke="#111" stroke-width="6"/>
+  <rect x="230" y="262" width="340" height="96" rx="28" fill="#ffffff"/>
+  <circle cx="300" cy="310" r="20" fill="#38c6d9"/>
+  <circle cx="360" cy="310" r="20" fill="#e63946"/>
+  <path d="M310 288h112" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+  <path d="M312 318h108" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+  <path d="M194 500h410" stroke="#111" stroke-width="10" stroke-linecap="round"/>
+  <text x="400" y="660" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#111">TRACKSNACK</text>
+</svg>

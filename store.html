@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Store — TRACKSNACK RECORDS</title>
+<meta name="description" content="Buy Tracksnack Records vinyl, cassettes and merch. Worldwide shipping.">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="taskbar">
+
+  <button class="menu-toggle">☰ MENU</button>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="releases.html">Releases</a>
+    <a href="artists.html">Artists</a>
+    <a href="store.html">Store</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Demos</a>
+  </div>
+  <span class="clock" id="clock">12:00 PM</span>
+</nav>
+
+<main class="wrap">
+  <h1 class="section-title">$ SHOP.EXE</h1>
+  <p class="lead">A single limited-run pre-order release, shipped worldwide with a free sticker in every order.</p>
+
+  <div class="notice" id="demo-banner">
+    🛒 <b>Demo storefront.</b> This page is set up as a single pre-order release so you can see the layout. To take real orders, connect Shopify — see <b>README.md</b> (it's a 5-minute setup).
+  </div>
+
+  <div class="pixel-rule"></div>
+
+  <h2 class="section-title">▶ PRE-ORDER RELEASE</h2>
+  <section class="grid grid-3">
+    <div class="window card">
+      <div class="title-bar"><span>snack_001</span><span class="dots"><span>x</span></span></div>
+      <div class="window-body" data-shopify-product="REPLACE_WITH_PRODUCT_ID_1">
+        <div class="thumb" style="background:#111;display:grid;place-items:center;padding:0;overflow:hidden">
+          <img src="assets/img/snack-sampler-art.png" alt="Snack Sampler 001 artwork" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <span class="chip green">PRE-ORDER</span>
+        <h3>Snack Sampler 001</h3>
+        <p class="meta">12" Vinyl · Limited first run</p>
+        <p>A first-run sampler of the label’s freshest cuts, pressed on heavyweight wax and available now as a pre-order.</p>
+        <p class="price">$28.00</p>
+        <button class="btn btn-go" data-demo-buy="Snack Sampler 001">PRE-ORDER</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="pixel-rule"></div>
+
+  <h2 class="section-title">◆ MERCH</h2>
+  <section class="grid grid-3">
+    <div class="window card">
+      <a class="card-link" href="tee.html">
+        <div class="title-bar"><span>merch_tee</span><span class="dots"><span>x</span></span></div>
+        <div class="window-body" data-shopify-product="REPLACE_WITH_PRODUCT_ID_4">
+          <div class="thumb" style="background:#16161d;display:grid;place-items:center;padding:0;overflow:hidden">
+            <img src="assets/img/tee-photo.png" alt="Classic Tee photo" style="width:100%;height:100%;object-fit:cover">
+          </div>
+          <h3>Classic Tee</h3>
+          <p class="meta">100% cotton · S–XXL</p>
+          <p class="price">$32.00</p>
+          <span class="btn btn-go card-link-button">VIEW PHOTOS</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="window card">
+      <a class="card-link" href="trucker.html">
+        <div class="title-bar"><span>merch_cap</span><span class="dots"><span>x</span></span></div>
+        <div class="window-body" data-shopify-product="REPLACE_WITH_PRODUCT_ID_5">
+          <div class="thumb" style="background:linear-gradient(135deg,#f2c14e,#e63946);display:grid;place-items:center;padding:0;overflow:hidden">
+            <img src="assets/img/trucker-photo.png" alt="Trucker photo" style="width:100%;height:100%;object-fit:cover">
+          </div>
+          <h3>Trucker</h3>
+          <p class="meta">6-panel · one size</p>
+          <p class="price">$26.00</p>
+          <span class="btn btn-go card-link-button">VIEW PHOTOS</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="window card">
+      <a class="card-link" href="trackpant.html">
+        <div class="title-bar"><span>merch_trackpant</span><span class="dots"><span>x</span></span></div>
+        <div class="window-body" data-shopify-product="REPLACE_WITH_PRODUCT_ID_6">
+          <div class="thumb" style="background:#16161d;display:grid;place-items:center;padding:0;overflow:hidden">
+            <img src="assets/img/trackpants.png" alt="Track Pant photo" style="width:100%;height:100%;object-fit:cover">
+          </div>
+          <h3>Track Pant</h3>
+          <p class="meta">Baggy nylon · one size</p>
+          <p class="price">$55.00</p>
+          <span class="btn btn-go card-link-button">VIEW PHOTOS</span>
+        </div>
+      </a>
+    </div>
+  </section>
+</main>
+
+<!-- floating demo cart bar -->
+<div id="demo-cart-bar" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:600;
+     background:var(--nes-green);color:#fff;border-top:2px solid #000;
+     font-family:var(--pixel);font-size:.6rem;padding:12px 18px;
+     align-items:center;justify-content:space-between;gap:12px;text-shadow:1px 1px 0 #000">
+  <span class="msg">Added to cart</span>
+  <span>🛒 CART: <span id="demo-cart-count">0</span> item(s)</span>
+</div>
+
+<footer class="site-footer">
+  <div class="inner">
+    <span>© <span id="yr"></span> TRACKSNACK RECORDS — all rights reserved.</span>
+    <span><a href="releases.html">Releases</a> · <a href="artists.html">Artists</a> · <a href="contact.html">Demos</a> · <a href="about.html">About</a></span>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script src="js/shopify-config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
